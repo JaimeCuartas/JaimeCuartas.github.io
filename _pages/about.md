@@ -25,7 +25,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am a PhD candidate in the Faculty of Information Technology at Monash University, Melbourne, Australia, since January 2025. I am supervised by [Alexey Ignatiev](https://alexeyignatiev.github.io/) and [Peter Stuckey](https://people.eng.unimelb.edu.au/pstuckey/) (Monash University), and externally by [Julian Gutierrez](https://profiles.sussex.ac.uk/p640350-julian-gutierrez) (University of Sussex, UK). My research focuses on explainable artificial intelligence (XAI) and formal languages; in particular, I study how to compute formal explanations for sequential decision making using formal methods.
+I am a PhD candidate in the Faculty of Information Technology at Monash University, Melbourne, Australia, since January 2024. I am supervised by [Alexey Ignatiev](https://alexeyignatiev.github.io/) and [Peter Stuckey](https://people.eng.unimelb.edu.au/pstuckey/) (Monash University), and externally by [Julian Gutierrez](https://profiles.sussex.ac.uk/p640350-julian-gutierrez) (University of Sussex, UK). My research focuses on explainable artificial intelligence (XAI) and formal languages; in particular, I study how to compute formal explanations for sequential decision making using formal methods.
 
 Before starting my PhD, I worked as a software developer at Seguros Bolívar in Colombia.
 
