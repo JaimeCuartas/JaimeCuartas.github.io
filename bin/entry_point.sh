@@ -39,12 +39,16 @@ start_jekyll() {
 
 start_jekyll
 
+# Watch the directory rather than the file itself: editors that save by writing a
+# temp file and renaming it over _config.yml remove a file-level watch, which makes
+# inotifywait exit non-zero and (under `set -e`) used to kill the container.
 while true; do
-    inotifywait -q -e modify,move,create,delete $CONFIG_FILE
-    if [ $? -eq 0 ]; then
+    changed=$(inotifywait -q -e close_write,modify,moved_to,create --format '%f' . || true)
+    if [ "$changed" = "$CONFIG_FILE" ]; then
         echo "Change detected to $CONFIG_FILE, restarting Jekyll"
-        jekyll_pid=$(pgrep -f jekyll)
-        kill -KILL $jekyll_pid
+        sleep 1 # let the editor finish writing before restarting
+        pkill -f "jekyll serve" || true
+        while pgrep -f "jekyll serve" >/dev/null; do sleep 0.5; done
         start_jekyll
     fi
 done
