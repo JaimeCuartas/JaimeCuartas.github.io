@@ -1,9 +1,14 @@
+# This file feeds two things:
+#   1. the CV page of the website (al_folio_cv plugin), and
+#   2. the PDF CV generated with RenderCV (https://docs.rendercv.com).
+# Some entries repeat a value under two field names (e.g. `title` + `name`, `awarder` + `location`)
+# because the website and RenderCV read different fields. Keep both copies in sync when editing.
 cv:
   name: Jaime Cuartas Granada
-  label: PhD Candidate, Faculty of Information Technology, Monash University
-  location: Melbourne, Australia
+  headline: PhD Candidate, Faculty of Information Technology, Monash University # PDF only
+  location: Melbourne, Australia # PDF only
+  email: Jaime.CuartasGranada@monash.edu
   website: https://jaimecuartas.github.io
-  summary: PhD candidate at Monash University working on explainable AI. My research develops formal methods to compute explanations for sequential decision making. Background in formal verification (model checking, timed automata) and industry experience as a back-end software engineer.
 
   social_networks:
     - network: GitHub
@@ -13,17 +18,91 @@ cv:
     - network: Google Scholar
       username: c6_DyhIAAAAJ
 
-  address:
-    city: Melbourne
-    region: Australia
-
   sections:
+    Summary:
+      - bullet: PhD candidate at Monash University working on explainable AI. My research develops formal methods to compute explanations for sequential decision making. Background in formal verification (model checking, timed automata) and industry experience as a back-end software engineer.
+
+    Education:
+      - institution: Monash University
+        location: Melbourne, Australia
+        area: Data Science & AI
+        degree: PhD
+        date: Jan 2024 – present
+        highlights:
+          - "Supervisors: [Alexey Ignatiev](https://alexeyignatiev.github.io/), [Peter Stuckey](https://people.eng.unimelb.edu.au/pstuckey/), [Julian Gutierrez](https://profiles.sussex.ac.uk/p640350-julian-gutierrez) (University of Sussex)"
+
+      - institution: Universidad del Valle
+        location: Cali, Colombia
+        area: Systems Engineering (Computer Science)
+        degree: BSc
+        date: Feb 2016 – Mar 2022
+        highlights:
+          - "GPA: 4.6/5.0"
+
+    Publications:
+      # `journal` is used by the PDF, `publisher` by the website; `authors` by the PDF, `summary` by the website.
+      - title: A Formal Framework for the Explanation of Finite Automata Decisions
+        authors:
+          - "**Jaime Cuartas**"
+          - Alexey Ignatiev
+          - Peter J. Stuckey
+        journal: arXiv preprint arXiv:2602.13351
+        publisher: arXiv preprint arXiv:2602.13351
+        date: 2026
+        url: https://arxiv.org/abs/2602.13351
+        summary: "**Jaime Cuartas**, Alexey Ignatiev, Peter J. Stuckey"
+
+      - title: "MUPPAAL: Efficient Elimination and Reduction of Useless Mutants in Real-Time Model-Based Systems"
+        authors:
+          - "**Jaime Cuartas**"
+          - David Cortés
+          - Joan Betancourt
+          - Jesús Aranda
+          - Maxime Cordy
+          - James Ortiz
+          - Gilles Perrouin
+          - Pierre-Yves Schobbens
+        journal: Software Testing, Verification and Reliability (STVR), 35(1):e1907
+        publisher: Software Testing, Verification and Reliability (STVR), 35(1):e1907
+        date: 2025
+        url: https://onlinelibrary.wiley.com/doi/10.1002/stvr.1907
+        summary: "**Jaime Cuartas**, David Cortés, Joan Betancourt, Jesús Aranda, Maxime Cordy, James Ortiz, Gilles Perrouin, Pierre-Yves Schobbens"
+
+      - title: "MUPPAAL: Reducing and Removing Equivalent and Duplicate Mutants in UPPAAL"
+        authors:
+          - "**Jaime Cuartas**"
+          - Jesús Aranda
+          - Maxime Cordy
+          - James Ortiz
+          - Gilles Perrouin
+          - Pierre-Yves Schobbens
+        journal: IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW)
+        publisher: IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW)
+        date: 2023
+        url: https://ieeexplore.ieee.org/document/10132193
+        summary: "**Jaime Cuartas**, Jesús Aranda, Maxime Cordy, James Ortiz, Gilles Perrouin, Pierre-Yves Schobbens"
+
+      - title: Formal Verification of a Mechanical Ventilator using UPPAAL
+        authors:
+          - "**Jaime Cuartas**"
+          - David Cortés
+          - Joan S. Betancourt
+          - Jesús Aranda
+          - José I. García
+          - Andrés M. Valencia
+          - James Ortiz
+        journal: 9th ACM SIGPLAN International Workshop on Formal Techniques for Safety-Critical Systems (FTSCS)
+        publisher: 9th ACM SIGPLAN International Workshop on Formal Techniques for Safety-Critical Systems (FTSCS)
+        date: 2023
+        url: https://dl.acm.org/doi/10.1145/3623503.3623536
+        summary: "**Jaime Cuartas**, David Cortés, Joan S. Betancourt, Jesús Aranda, José I. García, Andrés M. Valencia, James Ortiz"
+
+    # On the website, Experience is always shown first, whatever its position in this file.
     Experience:
       - company: Faculty of Information Technology, Monash University
         position: Teaching Associate
         location: Melbourne, Australia
-        start_date: "2025"
-        end_date: "2026"
+        date: 2025 – 2026
         highlights:
           - "[FIT5216 – Modelling Discrete Optimisation Problems](https://handbook.monash.edu/2026/units/FIT5216?year=2026) (Semester 1, 2025; Semester 1, 2026)"
           - "[FIT5222 – Planning and Automated Reasoning](https://handbook.monash.edu/2026/units/fit5222?year=2026) (Semester 2, 2026)"
@@ -31,8 +110,7 @@ cv:
       - company: Seguros Bolívar
         position: Software Engineer
         location: Colombia
-        start_date: Mar 2022
-        end_date: Dec 2023
+        date: Mar 2022 – Dec 2023
         summary: Seguros Bolívar is a Colombian company that bought the start-up [jelpit.com](http://jelpit.com/). My job as a software engineer was to improve the jelpit.com platform and support customer growth.
         highlights:
           - Designed and developed back-end services using Node.js, TypeScript, Git, and AWS.
@@ -42,156 +120,116 @@ cv:
       - company: PReCISE Research Center, University of Namur
         position: Research Trainee
         location: Namur, Belgium
-        start_date: Aug 2021
-        end_date: Feb 2022
+        date: Aug 2021 – Feb 2022
         summary: Completed the second half of my BSc thesis and took master's courses in process algebras and model checking, funded by an Erasmus+ scholarship.
 
       - company: Avispa Research Group, Universidad del Valle
         position: Undergraduate Researcher
         location: Cali, Colombia
-        start_date: Feb 2016
-        end_date: Mar 2022
+        date: Feb 2016 – Mar 2022
         summary: "Thesis: *Model-based mutation testing with timed automata*."
 
-    Education:
-      - institution: Monash University
-        location: Melbourne, Australia
-        area: Data Science & AI
-        studyType: PhD
-        start_date: Jan 2024
-        end_date: present
-        highlights:
-          - "Supervisors: [Alexey Ignatiev](https://alexeyignatiev.github.io/), [Peter Stuckey](https://people.eng.unimelb.edu.au/pstuckey/), [Julian Gutierrez](https://profiles.sussex.ac.uk/p640350-julian-gutierrez) (University of Sussex)"
-
-      - institution: Universidad del Valle
-        location: Cali, Colombia
-        area: Systems Engineering (Computer Science)
-        studyType: BSc
-        start_date: Feb 2016
-        end_date: Mar 2022
-        highlights:
-          - "GPA: 4.6/5.0"
-
-    Publications:
-      - title: A Formal Framework for the Explanation of Finite Automata Decisions
-        authors:
-          - Jaime Cuartas
-          - Alexey Ignatiev
-          - Peter J. Stuckey
-        publisher: arXiv preprint arXiv:2602.13351
-        releaseDate: "2026"
-        url: https://arxiv.org/abs/2602.13351
-        summary: "**Jaime Cuartas**, Alexey Ignatiev, Peter J. Stuckey"
-
-      - title: "MUPPAAL: Efficient Elimination and Reduction of Useless Mutants in Real-Time Model-Based Systems"
-        authors:
-          - Jaime Cuartas
-          - David Cortés
-          - Joan Betancourt
-          - Jesús Aranda
-          - Maxime Cordy
-          - James Ortiz
-          - Gilles Perrouin
-          - Pierre-Yves Schobbens
-        publisher: Software Testing, Verification and Reliability (STVR), 35(1):e1907
-        releaseDate: "2025"
-        url: https://onlinelibrary.wiley.com/doi/10.1002/stvr.1907
-        summary: "**Jaime Cuartas**, David Cortés, Joan Betancourt, Jesús Aranda, Maxime Cordy, James Ortiz, Gilles Perrouin, Pierre-Yves Schobbens"
-
-      - title: "MUPPAAL: Reducing and Removing Equivalent and Duplicate Mutants in UPPAAL"
-        authors:
-          - Jaime Cuartas
-          - Jesús Aranda
-          - Maxime Cordy
-          - James Ortiz
-          - Gilles Perrouin
-          - Pierre-Yves Schobbens
-        publisher: IEEE International Conference on Software Testing, Verification and Validation Workshops (ICSTW)
-        releaseDate: "2023"
-        url: https://ieeexplore.ieee.org/document/10132193
-        summary: "**Jaime Cuartas**, Jesús Aranda, Maxime Cordy, James Ortiz, Gilles Perrouin, Pierre-Yves Schobbens"
-
-      - title: Formal Verification of a Mechanical Ventilator using UPPAAL
-        authors:
-          - Jaime Cuartas
-          - David Cortés
-          - Joan S. Betancourt
-          - Jesús Aranda
-          - José I. García
-          - Andrés M. Valencia
-          - James Ortiz
-        publisher: 9th ACM SIGPLAN International Workshop on Formal Techniques for Safety-Critical Systems (FTSCS)
-        releaseDate: "2023"
-        url: https://dl.acm.org/doi/10.1145/3623503.3623536
-        summary: "**Jaime Cuartas**, David Cortés, Joan S. Betancourt, Jesús Aranda, José I. García, Andrés M. Valencia, James Ortiz"
-
     Awards:
+      # `title`, `awarder`, `date`, `summary` are used by the website; `label` + `details` by the PDF.
       - title: Faculty of Information Technology PhD Scholarship
         awarder: Monash University
         date: 2024 – present
+        label: Faculty of Information Technology PhD Scholarship
+        details: "Monash University, 2024 – present"
 
       - title: Erasmus+ Traineeship Scholarship
         awarder: University of Namur, Belgium
         date: 2021 – 2022
+        label: Erasmus+ Traineeship Scholarship
+        details: "University of Namur, Belgium, 2021 – 2022"
 
       - title: Tuition Scholarship
         awarder: Universidad del Valle
         date: 2016 – 2021
         summary: Awarded for 8 semesters.
+        label: Tuition Scholarship
+        details: "Universidad del Valle, 2016 – 2021. Awarded for 8 semesters."
 
     Skills:
+      # `name` + `keywords` are used by the website, `label` + `details` by the PDF.
       - name: Formal methods
+        label: Formal methods
         icon: fa-solid fa-diagram-project
         keywords: "Model checking (UPPAAL), timed automata, TCTL, µ-calculus, process algebra (ACP)"
+        details: "Model checking (UPPAAL), timed automata, TCTL, µ-calculus, process algebra (ACP)"
 
       - name: Programming
+        label: Programming
         icon: fa-solid fa-code
         keywords: "Python, C++, TypeScript/JavaScript"
+        details: "Python, C++, TypeScript/JavaScript"
 
       - name: Tools
+        label: Tools
         icon: fa-solid fa-screwdriver-wrench
         keywords: "SAT/SMT (PySAT), MiniZinc, Git, Node.js, AWS, MongoDB"
+        details: "SAT/SMT (PySAT), MiniZinc, Git, Node.js, AWS, MongoDB"
 
     Certificates:
+      # `name`, `issuer`, `date`, `url` are used by the website; `label` + `details` by the PDF.
       - name: Sample-based Learning Methods
         issuer: University of Alberta (Coursera)
-        date: "2024"
+        date: 2024
         url: https://coursera.org/share/9cc032c6ec52712250a343cdb37e8a3c
+        label: Sample-based Learning Methods
+        details: "University of Alberta (Coursera), 2024 · [Certificate](https://coursera.org/share/9cc032c6ec52712250a343cdb37e8a3c)"
 
       - name: Fundamentals of Reinforcement Learning
         issuer: University of Alberta (Coursera)
-        date: "2024"
+        date: 2024
         url: https://coursera.org/share/d4657c05f07aaf2b0e469baf1f791a9b
+        label: Fundamentals of Reinforcement Learning
+        details: "University of Alberta (Coursera), 2024 · [Certificate](https://coursera.org/share/d4657c05f07aaf2b0e469baf1f791a9b)"
 
       - name: "System Validation (2): Model Process Behaviour"
         issuer: 28DIGITAL (Coursera)
-        date: "2024"
+        date: 2024
         url: https://coursera.org/share/853dc3821b99f9fdd57586ffd505c890
+        label: "System Validation (2): Model Process Behaviour"
+        details: "28DIGITAL (Coursera), 2024 · [Certificate](https://coursera.org/share/853dc3821b99f9fdd57586ffd505c890)"
 
       - name: "System Validation: Automata and Behavioural Equivalences"
         issuer: 28DIGITAL (Coursera)
-        date: "2020"
+        date: 2020
         url: https://coursera.org/share/7fd8f4378ec46d1b70654ed1c69fd448
+        label: "System Validation: Automata and Behavioural Equivalences"
+        details: "28DIGITAL (Coursera), 2020 · [Certificate](https://coursera.org/share/7fd8f4378ec46d1b70654ed1c69fd448)"
 
       - name: Machine Learning with Python
         issuer: IBM (Coursera)
-        date: "2024"
+        date: 2024
         url: https://coursera.org/share/7260c07cd67b19cb12349ef44dc95b84
+        label: Machine Learning with Python
+        details: "IBM (Coursera), 2024 · [Certificate](https://coursera.org/share/7260c07cd67b19cb12349ef44dc95b84)"
 
       - name: Discrete Optimization
         issuer: Georgia Institute of Technology (Coursera)
-        date: "2023"
+        date: 2023
         url: https://coursera.org/share/15be2a42e22e4da2b57ad18ff49e02c1
+        label: Discrete Optimization
+        details: "Georgia Institute of Technology (Coursera), 2023 · [Certificate](https://coursera.org/share/15be2a42e22e4da2b57ad18ff49e02c1)"
 
     References:
+      # `name` + `reference` are used by the website; `label` + `details` by the PDF.
       - name: Associate Professor Alexey Ignatiev
         icon: fa-solid fa-user
         reference: "Monash University · [Homepage](https://alexeyignatiev.github.io/)"
+        label: Associate Professor Alexey Ignatiev
+        details: "Monash University · [Homepage](https://alexeyignatiev.github.io/)"
 
       - name: Professor Peter J. Stuckey
         icon: fa-solid fa-user
         reference: "Monash University · [Homepage](https://people.eng.unimelb.edu.au/pstuckey/)"
+        label: Professor Peter J. Stuckey
+        details: "Monash University · [Homepage](https://people.eng.unimelb.edu.au/pstuckey/)"
 
       - name: Associate Professor Julian Gutierrez
         icon: fa-solid fa-user
         reference: "University of Sussex · [Homepage](https://profiles.sussex.ac.uk/p640350-julian-gutierrez)"
+        label: Associate Professor Julian Gutierrez
+        details: "University of Sussex · [Homepage](https://profiles.sussex.ac.uk/p640350-julian-gutierrez)"
