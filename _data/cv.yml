@@ -20,7 +20,7 @@ cv:
 
   sections:
     Summary:
-      - bullet: PhD candidate at Monash University working on explainable, interpretable and trustworthy AI. My research develops formal methods and automated reasoning (SAT/SMT) to compute rigorous, provably correct explanations for sequential decision-making systems, with first-author work under review at JAIR and TCS. Background in formal verification (model checking, timed automata) and industry experience building production back-end systems in insurance and financial services.
+      - bullet: PhD candidate at Monash University working on explainable, interpretable and trustworthy AI. My research develops formal methods and automated reasoning (SAT/SMT) to compute rigorous, provably correct explanations for sequential decision-making systems, with a first-author journal publication (STVR) and first-author work under review at JAIR and TCS. Background in formal verification (model checking, timed automata) and industry experience building production back-end systems in insurance and financial services.
 
     Education:
       - institution: Monash University
