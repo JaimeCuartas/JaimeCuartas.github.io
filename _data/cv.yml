@@ -20,7 +20,7 @@ cv:
 
   sections:
     Summary:
-      - bullet: PhD candidate at Monash University working on explainable AI. My research develops formal methods to compute explanations for sequential decision making. Background in formal verification (model checking, timed automata) and industry experience as a back-end software engineer.
+      - bullet: PhD candidate at Monash University working on explainable, interpretable and trustworthy AI. My research develops formal methods and automated reasoning (SAT/SMT) to compute rigorous, provably correct explanations for sequential decision-making systems, with first-author work under review at JAIR and TCS. Background in formal verification (model checking, timed automata) and industry experience building production back-end systems in insurance and financial services.
 
     Education:
       - institution: Monash University
@@ -41,13 +41,24 @@ cv:
 
     Publications:
       # `journal` is used by the PDF, `publisher` by the website; `authors` by the PDF, `summary` by the website.
-      - title: A Formal Framework for the Explanation of Finite Automata Decisions
+      - title: Formally Explaining Context-Free Languages
         authors:
           - "**Jaime Cuartas**"
           - Alexey Ignatiev
           - Peter J. Stuckey
-        journal: arXiv preprint arXiv:2602.13351
-        publisher: arXiv preprint arXiv:2602.13351
+          - Julian Gutierrez
+        journal: Under review at Theoretical Computer Science (TCS)
+        publisher: Under review at Theoretical Computer Science (TCS)
+        date: 2026
+        summary: "**Jaime Cuartas**, Alexey Ignatiev, Peter J. Stuckey, Julian Gutierrez"
+
+      - title: Formal Explanations for Finite Automata Decisions
+        authors:
+          - "**Jaime Cuartas**"
+          - Alexey Ignatiev
+          - Peter J. Stuckey
+        journal: Under review at Journal of Artificial Intelligence Research (JAIR)
+        publisher: Under review at Journal of Artificial Intelligence Research (JAIR)
         date: 2026
         url: https://arxiv.org/abs/2602.13351
         summary: "**Jaime Cuartas**, Alexey Ignatiev, Peter J. Stuckey"
@@ -107,11 +118,11 @@ cv:
           - "[FIT5216 – Modelling Discrete Optimisation Problems](https://handbook.monash.edu/2026/units/FIT5216?year=2026) (Semester 1, 2025; Semester 1, 2026)"
           - "[FIT5222 – Planning and Automated Reasoning](https://handbook.monash.edu/2026/units/fit5222?year=2026) (Semester 2, 2026)"
 
-      - company: Seguros Bolívar
+      - company: Seguros Bolívar (insurance and financial services)
         position: Software Engineer
         location: Colombia
         date: Mar 2022 – Dec 2023
-        summary: Seguros Bolívar is a Colombian company that bought the start-up [jelpit.com](http://jelpit.com/). My job as a software engineer was to improve the jelpit.com platform and support customer growth.
+        summary: Seguros Bolívar is a Colombian insurance and financial services company that bought the start-up [jelpit.com](http://jelpit.com/). My job as a software engineer was to improve the jelpit.com platform and support customer growth.
         highlights:
           - Designed and developed back-end services using Node.js, TypeScript, Git, and AWS.
           - Troubleshot and fixed bugs in the back-end to ensure the operation of their applications.
