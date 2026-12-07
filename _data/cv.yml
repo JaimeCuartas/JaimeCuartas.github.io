@@ -29,6 +29,7 @@ cv:
         degree: PhD
         date: Jan 2024 – present
         highlights:
+          - "Thesis: *Formal Explainability for Artificial Intelligence in Dynamic Environments*"
           - "Supervisors: [Alexey Ignatiev](https://alexeyignatiev.github.io/), [Peter Stuckey](https://people.eng.unimelb.edu.au/pstuckey/), [Julian Gutierrez](https://profiles.sussex.ac.uk/p640350-julian-gutierrez) (University of Sussex)"
 
       - institution: Universidad del Valle
@@ -137,7 +138,7 @@ cv:
       - company: Avispa Research Group, Universidad del Valle
         position: Undergraduate Researcher
         location: Cali, Colombia
-        date: Feb 2016 – Mar 2022
+        date: Jun 2019 – Mar 2022
         summary: "Thesis: *Model-based mutation testing with timed automata*."
 
     Awards:
@@ -188,59 +189,59 @@ cv:
         date: 2024
         url: https://coursera.org/share/9cc032c6ec52712250a343cdb37e8a3c
         label: Sample-based Learning Methods
-        details: "University of Alberta (Coursera), 2024 · [Certificate](https://coursera.org/share/9cc032c6ec52712250a343cdb37e8a3c)"
+        details: "University of Alberta (Coursera), 2024, [Certificate](https://coursera.org/share/9cc032c6ec52712250a343cdb37e8a3c)"
 
       - name: Fundamentals of Reinforcement Learning
         issuer: University of Alberta (Coursera)
         date: 2024
         url: https://coursera.org/share/d4657c05f07aaf2b0e469baf1f791a9b
         label: Fundamentals of Reinforcement Learning
-        details: "University of Alberta (Coursera), 2024 · [Certificate](https://coursera.org/share/d4657c05f07aaf2b0e469baf1f791a9b)"
+        details: "University of Alberta (Coursera), 2024, [Certificate](https://coursera.org/share/d4657c05f07aaf2b0e469baf1f791a9b)"
 
       - name: "System Validation (2): Model Process Behaviour"
         issuer: 28DIGITAL (Coursera)
         date: 2024
         url: https://coursera.org/share/853dc3821b99f9fdd57586ffd505c890
         label: "System Validation (2): Model Process Behaviour"
-        details: "28DIGITAL (Coursera), 2024 · [Certificate](https://coursera.org/share/853dc3821b99f9fdd57586ffd505c890)"
+        details: "28DIGITAL (Coursera), 2024, [Certificate](https://coursera.org/share/853dc3821b99f9fdd57586ffd505c890)"
 
       - name: "System Validation: Automata and Behavioural Equivalences"
         issuer: 28DIGITAL (Coursera)
         date: 2020
         url: https://coursera.org/share/7fd8f4378ec46d1b70654ed1c69fd448
         label: "System Validation: Automata and Behavioural Equivalences"
-        details: "28DIGITAL (Coursera), 2020 · [Certificate](https://coursera.org/share/7fd8f4378ec46d1b70654ed1c69fd448)"
+        details: "28DIGITAL (Coursera), 2020, [Certificate](https://coursera.org/share/7fd8f4378ec46d1b70654ed1c69fd448)"
 
       - name: Machine Learning with Python
         issuer: IBM (Coursera)
         date: 2024
         url: https://coursera.org/share/7260c07cd67b19cb12349ef44dc95b84
         label: Machine Learning with Python
-        details: "IBM (Coursera), 2024 · [Certificate](https://coursera.org/share/7260c07cd67b19cb12349ef44dc95b84)"
+        details: "IBM (Coursera), 2024, [Certificate](https://coursera.org/share/7260c07cd67b19cb12349ef44dc95b84)"
 
       - name: Discrete Optimization
         issuer: Georgia Institute of Technology (Coursera)
         date: 2023
         url: https://coursera.org/share/15be2a42e22e4da2b57ad18ff49e02c1
         label: Discrete Optimization
-        details: "Georgia Institute of Technology (Coursera), 2023 · [Certificate](https://coursera.org/share/15be2a42e22e4da2b57ad18ff49e02c1)"
+        details: "Georgia Institute of Technology (Coursera), 2023, [Certificate](https://coursera.org/share/15be2a42e22e4da2b57ad18ff49e02c1)"
 
     References:
       # `name` + `reference` are used by the website; `label` + `details` by the PDF.
       - name: Associate Professor Alexey Ignatiev
         icon: fa-solid fa-user
-        reference: "Monash University · [Homepage](https://alexeyignatiev.github.io/)"
+        reference: "Monash University, [Homepage](https://alexeyignatiev.github.io/)"
         label: Associate Professor Alexey Ignatiev
-        details: "Monash University · [Homepage](https://alexeyignatiev.github.io/)"
+        details: "Monash University, [Homepage](https://alexeyignatiev.github.io/)"
 
       - name: Professor Peter J. Stuckey
         icon: fa-solid fa-user
-        reference: "Monash University · [Homepage](https://people.eng.unimelb.edu.au/pstuckey/)"
+        reference: "Monash University, [Homepage](https://people.eng.unimelb.edu.au/pstuckey/)"
         label: Professor Peter J. Stuckey
-        details: "Monash University · [Homepage](https://people.eng.unimelb.edu.au/pstuckey/)"
+        details: "Monash University, [Homepage](https://people.eng.unimelb.edu.au/pstuckey/)"
 
       - name: Associate Professor Julian Gutierrez
         icon: fa-solid fa-user
-        reference: "University of Sussex · [Homepage](https://profiles.sussex.ac.uk/p640350-julian-gutierrez)"
+        reference: "University of Sussex, [Homepage](https://profiles.sussex.ac.uk/p640350-julian-gutierrez)"
         label: Associate Professor Julian Gutierrez
-        details: "University of Sussex · [Homepage](https://profiles.sussex.ac.uk/p640350-julian-gutierrez)"
+        details: "University of Sussex, [Homepage](https://profiles.sussex.ac.uk/p640350-julian-gutierrez)"
