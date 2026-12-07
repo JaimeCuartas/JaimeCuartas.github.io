@@ -5,10 +5,15 @@ design:
     size: a4
     show_footer: false
     show_top_note: false
+  header:
+    connections:
+      display_urls_instead_of_usernames: true # e.g. linkedin.com/in/... instead of just the username
   typography:
     alignment: justified-with-no-hyphenation # no word breaks, so CV scanners read whole words
   sections:
     show_time_spans_in: [] # don't print "1 year 2 months" next to dates
   templates:
+    experience_entry:
+      main_column: "**POSITION**, COMPANY\nSUMMARY\nHIGHLIGHTS" # job title first and in bold
     publication_entry:
-      main_column: "**TITLE**\nAUTHORS\nURL (JOURNAL)" # authors come from `authors`; `summary` is for the website
+      main_column: "**TITLE**\nAUTHORS\n*JOURNAL*\nURL" # authors come from `authors`; `summary` is for the website
