@@ -1,6 +1,6 @@
 ---
 layout: about
-title: about
+title: About
 permalink: /
 subtitle: <a href='https://www.monash.edu/it'>Faculty of IT, Monash University</a>
 

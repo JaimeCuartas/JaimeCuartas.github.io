@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: teaching
+title: Teaching
 description: Units I have taught at Monash University.
 nav: true
 nav_order: 6
