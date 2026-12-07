@@ -1,6 +1,6 @@
 # Jaime Cuartas Granada
 
-Personal academic website of Jaime Cuartas Granada, PhD candidate in the Faculty of Information Technology at Monash University.
+Personal website.
 
 **Website:** [jaimecuartas.github.io](https://jaimecuartas.github.io)
 
