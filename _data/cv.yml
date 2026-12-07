@@ -122,11 +122,11 @@ cv:
         position: Software Engineer
         location: Colombia
         date: Mar 2022 – Dec 2023
-        summary: Seguros Bolívar is a Colombian insurance and financial services company that bought the start-up [jelpit.com](http://jelpit.com/). My job as a software engineer was to improve the jelpit.com platform and support customer growth.
+        summary: Back-end development for [jelpit.com](http://jelpit.com/), a start-up acquired by the company.
         highlights:
-          - Designed and developed back-end services using Node.js, TypeScript, Git, and AWS.
-          - Troubleshot and fixed bugs in the back-end to ensure the operation of their applications.
-          - Contributed to continuous improvement and coordinated integration with other teams across the company.
+          - Designed and developed back-end services with Node.js, TypeScript and AWS.
+          - Diagnosed and fixed bugs in production back-end systems.
+          - Coordinated integration with other teams across the company.
 
       - company: PReCISE Research Center, University of Namur
         position: Research Trainee
