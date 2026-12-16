@@ -1,4 +1,5 @@
 ---
+published: false # template demo page, hidden from the site
 layout: book-shelf
 title: bookshelf
 permalink: /books/

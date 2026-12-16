@@ -1,4 +1,5 @@
 ---
+published: false # template demo page, hidden from the site
 layout: page
 permalink: /publications/
 title: publications
